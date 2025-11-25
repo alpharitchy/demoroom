@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "columns": 4,
+  "tiles": [
+    {
+      "type": "PING",
+      "label": "Server Hive Showroom",
+      "params": {
+        "hostname": "10.1.30.10"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Console NMS Showroom",
+      "params": {
+        "hostname": "192.168.63.71"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Roompad Showroom",
+      "params": {
+        "hostname": "10.1.30.137"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Netio Showroom",
+      "params": {
+        "hostname": "10.1.30.156"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Camera Showroom",
+      "params": {
+        "hostname": "10.1.30.138"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Medicapture Showroom",
+      "params": {
+        "hostname": "10.1.30.106"
+      }
+    },
+    {
+      "type": "PING",
+      "label": "Audio Showroom",
+      "params": {
+        "hostname": "10.1.20.152"
+      }
+    },
+    {
+      "type": "PORT",
+      "label": "Service NMS Showroom",
+      "params": {
+        "hostname": "192.168.63.71",
+        "port": 8443
+      }
+    }
+  ]
+}
